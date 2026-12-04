@@ -7,6 +7,10 @@ permalink: /articles/
 title: "Articles"
 ---
 
+[![Banner](N202612051/banner.png)](N202612051/)
+05.12.2026 **NOTICE** • [The Yawning Chihuahua to publish more #WhatTheBeep rear seatbelt reminder evaluations](N202612051/)
+
+
 [![Banner](N202611201/banner.png)](N202611201/)
 20.11.2026 **NOTICE** • [Mahindra XUV400 gains intelligent rear seatbelt reminder](N202611201/)
 
