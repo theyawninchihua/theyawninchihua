@@ -1,0 +1,15 @@
+MG WINDSOR EV
+WTB051226MWI1
+car.png
+09.12.26
+Commute 38 kWh
+YES
+../video_elements/tests/WTB051226MWI1/1_cfr.mp4
+YES
+../video_elements/tests/WTB051226MWI1/2_cfr.mp4
+NO
+../video_elements/tests/WTB051226MWI1/3_cfr.mp4
+NO
+../video_elements/tests/WTB051226MWI1/4_cfr.mp4
+film.mp4
+../video_elements/intro.mp3
