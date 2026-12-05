@@ -18,6 +18,6 @@ The Yawning Chihuahua publishes [#WhatTheBeep rear seatbelt reminder evaluations
 Wednesday, 9 December 2026 at 11:00 AM IST
 
 **WHERE:**  
-On the [The Yawning Chihuahua website](../..) and [on Twitter](https://x.com/theyawninchihua).
+On the [The Yawning Chihuahua website](../..) and [on Twitter](https://x.com/theyawninchihua)
 
 [click to go back to articles](../)
