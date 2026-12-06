@@ -9,7 +9,7 @@ title: "Home"
 
 ## Latest articles
 
-[![Banner](articles/N202612051/banner.png)](articles/N202612051/)05.12.2026 **NOTICE** • [The Yawning Chihuahua to publish more #WhatTheBeep rear seatbelt reminder evaluations](articles/N202612051/)
+[![Banner](articles/N202612051/banner.png)](articles/N202612051/)05.12.2026 **NOTICE** • [The Yawning Chihuahua to publish new #WhatTheBeep rear seatbelt reminder evaluations](articles/N202612051/)
 
 | | | |
 | --- | --- | --- |
