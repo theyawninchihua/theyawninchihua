@@ -169,7 +169,9 @@ The Yawning Chihuahua is informally and independently evaluating the rear seatbe
 
 ### What is the problem being targeted by #WhatTheBeep?
 
-By design, the rear seatbelt reminders of many Indian **cars don't beep when they should, or beep when they shouldn't.** Unlike some global consumer tests, current Indian regulations and consumer tests do not require rear seatbelt reminders to have occupant detection for compliance or credit, and only require an audible signal in a change-of-status event, i.e., when a rear occupant's seatbelt *becomes* unfastened while driving.
+Despite being one of the most effective ways to reduce the risk of serious injury or death in a crash, seatbelt use in the rear seats in India remains poor (see [Bangalore Mirror](https://bangaloremirror.indiatimes.com/bangalore/others/its-time-to-buckle-up-now-says-study/articleshow/136468471.cms)).
+
+Yet, by design, the rear seatbelt reminders now fitted to many Indian **cars don't beep when they should, or beep when they shouldn't.** Unlike some global consumer tests, current **Indian regulations and consumer tests do not require rear seatbelt reminders to have occupant detection** for compliance or credit, and only require an audible signal in a change-of-status event, i.e., when a rear occupant's seatbelt *becomes* unfastened while driving.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/yYrKh6DYGqM?si=7urVlsTSWs1B0FBL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
