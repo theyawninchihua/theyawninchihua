@@ -1,7 +1,7 @@
 ---
 layout: page
 description: "Publication of new #WhatTheBeep result(s)."
-title: "MG Windsor impresses with enhanced rear seatbelt reminder as Toyota Hycross disappoints again in latest #WhatTheBeep results"
+title: "MG's Windsor EV impresses with enhanced rear seatbelt reminder as Toyota Innova Hycross disappoints again"
 twitter_card:
     type: "summary_large_image"
     image: https://theyawninchihua.github.io/theyawninchihua/articles/N202612091/banner.png
