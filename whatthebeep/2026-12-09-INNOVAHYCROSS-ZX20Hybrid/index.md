@@ -46,7 +46,7 @@ in-person testing
 
 ### Video
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/kS0aRHg_P2g?si=wB-jlj1Vg6zAJYdc" title="YouTube video player" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/b7MmjAEMj7A?si=uFObV-gJpAc4RVD0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### Manual URL
 [link to manufacturer website](https://ownersmanual-media.toyotabharat.com/innova-hycross-om-2026-hybrid.pdf)
