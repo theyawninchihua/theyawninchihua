@@ -17,69 +17,73 @@ The Yawning Chihuahua is informally and independently evaluating the rear seatbe
 
 |  |  |  |
 | - | - | - |
-| **[Mahindra XUV400 (^)](2026-11-20-XUV400-ECPro35kWh/)** | **[Tata SIERRA.EV (^)](2026-11-14-SIERRAEV-Pure63kWhRWD/)** | **[Renault DUSTER E-TECH (^)](2026-11-14-DUSTERETECH-evolutionETech160/)** |
-| **<span style="font-family: monospace; color: green;">PASS</span>** | **<span style="font-family: monospace; color: green;">PASS</span>** | **<span style="font-family: monospace; color: red;">FAIL</span>** |
-| 20.11.26 | 14.11.26 | 14.11.26 |
+| **[MG WINDSOR EV](2026-12-09-WINDSOREV-Commute38kWh/)** | **[Toyota INNOVA HYCROSS](2026-12-09-INNOVAHYCROSS-ZX20Hybrid/)** | **[Mahindra XUV400 (^)](2026-11-20-XUV400-ECPro35kWh/)** |
+| **<span style="font-family: monospace; color: green;">PASS</span>** | **<span style="font-family: monospace; color: red;">FAIL</span>** | **<span style="font-family: monospace; color: green;">PASS</span>** |
+| 09.12.26 | 09.12.26 | 20.11.26 |
 |  |  |  |
-| **[Mercedes-Maybach S-CLASS (^)](2026-11-14-SCLASS-S580e/)** | **[Maruti Suzuki GRAND VITARA](2026-10-30-GRANDVITARA-DeltaSCNG/)** | **[Mahindra THAR OG (^)](2026-10-27-THAROG-AXTRWD3door/)** |
-| **<span style="font-family: monospace; color: red;">FAIL</span>** | **<span style="font-family: monospace; color: red;">FAIL</span>** | **<span style="font-family: monospace; color: green;">PASS</span>** |
-| 14.11.26 | 30.10.26 | 27.10.26 |
+| **[Tata SIERRA.EV (^)](2026-11-14-SIERRAEV-Pure63kWhRWD/)** | **[Renault DUSTER E-TECH (^)](2026-11-14-DUSTERETECH-evolutionETech160/)** | **[Mercedes-Maybach S-CLASS (^)](2026-11-14-SCLASS-S580e/)** |
+| **<span style="font-family: monospace; color: green;">PASS</span>** | **<span style="font-family: monospace; color: red;">FAIL</span>** | **<span style="font-family: monospace; color: red;">FAIL</span>** |
+| 14.11.26 | 14.11.26 | 14.11.26 |
 |  |  |  |
-| **[Hyundai BAYON (^)](2026-10-27-BAYON-HX215MPI/)** | **[Toyota GLANZA (^)](2026-10-15-GLANZA-E/)** | **[Honda ELEVATE (^)](2026-10-07-ELEVATE-SV15iVTEC/)** |
-| **<span style="font-family: monospace; color: red;">FAIL</span>** | **<span style="font-family: monospace; color: red;">FAIL</span>** | **<span style="font-family: monospace; color: red;">FAIL</span>** |
-| 27.10.26 | 15.10.26 | 07.10.26 |
-|  |  |  |
-| **[Tata AERIS (^)](2026-09-30-AERIS-Smart12Revotron/)** | **[Mahindra BOLERO NEO PLUS (^)](2026-09-29-BOLERONEOPLUS-P420mHawk/)** | **[Toyota INNOVA HYCROSS](2026-09-18-INNOVAHYCROSS-ZX20Hybrid/)** |
+| **[Maruti Suzuki GRAND VITARA](2026-10-30-GRANDVITARA-DeltaSCNG/)** | **[Mahindra THAR OG (^)](2026-10-27-THAROG-AXTRWD3door/)** | **[Hyundai BAYON (^)](2026-10-27-BAYON-HX215MPI/)** |
 | **<span style="font-family: monospace; color: red;">FAIL</span>** | **<span style="font-family: monospace; color: green;">PASS</span>** | **<span style="font-family: monospace; color: red;">FAIL</span>** |
-| 30.09.26 | 29.09.26 | 18.09.26 |
+| 30.10.26 | 27.10.26 | 27.10.26 |
 |  |  |  |
-| **[Kia CARENS CLAVIS EV](2026-09-18-CARENSCLAVISEV-HTX742kWh/)** | **[Hyundai VERNA](2026-09-18-VERNA-allvariants/)** | **[Hyundai AURA](2026-09-18-AURA-PRIMESD12CNG/)** |
+| **[Toyota GLANZA (^)](2026-10-15-GLANZA-E/)** | **[Honda ELEVATE (^)](2026-10-07-ELEVATE-SV15iVTEC/)** | **[Tata AERIS (^)](2026-09-30-AERIS-Smart12Revotron/)** |
 | **<span style="font-family: monospace; color: red;">FAIL</span>** | **<span style="font-family: monospace; color: red;">FAIL</span>** | **<span style="font-family: monospace; color: red;">FAIL</span>** |
-| 18.09.26 | 18.09.26 | 18.09.26 |
+| 15.10.26 | 07.10.26 | 30.09.26 |
 |  |  |  |
-| **[Kia SORENTO (^)](2026-09-09-SORENTO-HTE7SmartstreamD22/)** | **[Maruti Suzuki BALENO (^)](2026-09-08-BALENO-Sigma/)** | **[Toyota RUMION](2026-08-28-RUMION-SCNG/)** |
+| **[Mahindra BOLERO NEO PLUS (^)](2026-09-29-BOLERONEOPLUS-P420mHawk/)** | **[Toyota INNOVA HYCROSS](2026-09-18-INNOVAHYCROSS-ZX20Hybrid/)** | **[Kia CARENS CLAVIS EV](2026-09-18-CARENSCLAVISEV-HTX742kWh/)** |
+| **<span style="font-family: monospace; color: green;">PASS</span>** | **<span style="font-family: monospace; color: red;">FAIL</span>** | **<span style="font-family: monospace; color: red;">FAIL</span>** |
+| 29.09.26 | 18.09.26 | 18.09.26 |
+|  |  |  |
+| **[Hyundai VERNA](2026-09-18-VERNA-allvariants/)** | **[Hyundai AURA](2026-09-18-AURA-PRIMESD12CNG/)** | **[Kia SORENTO (^)](2026-09-09-SORENTO-HTE7SmartstreamD22/)** |
 | **<span style="font-family: monospace; color: red;">FAIL</span>** | **<span style="font-family: monospace; color: red;">FAIL</span>** | **<span style="font-family: monospace; color: red;">FAIL</span>** |
-| 09.09.26 | 08.09.26 | 28.08.26 |
+| 18.09.26 | 18.09.26 | 09.09.26 |
 |  |  |  |
-| **[Maruti Suzuki ERTIGA](2026-08-28-ERTIGA-VXiOSCNG/)** | **[Toyota URBAN CRUISER HYRYDER](2026-08-21-URBANCRUISERHYRYDER-ECNGS/)** | **[Kia SYROS EV (^)](2026-08-05-SYROSEV-HTK42kWh/)** |
+| **[Maruti Suzuki BALENO (^)](2026-09-08-BALENO-Sigma/)** | **[Toyota RUMION](2026-08-28-RUMION-SCNG/)** | **[Maruti Suzuki ERTIGA](2026-08-28-ERTIGA-VXiOSCNG/)** |
 | **<span style="font-family: monospace; color: red;">FAIL</span>** | **<span style="font-family: monospace; color: red;">FAIL</span>** | **<span style="font-family: monospace; color: red;">FAIL</span>** |
-| 28.08.26 | 21.08.26 | 05.08.26 |
+| 08.09.26 | 28.08.26 | 28.08.26 |
 |  |  |  |
-| **[Honda ZR-V e:HEV (^)](2026-07-31-ZRVeHEV-EX20iMMD/)** | **[Maruti Suzuki BREZZA (^)](2026-07-29-BREZZA-LXi10BoosterJet/)** | **[Nissan TEKTON (^)](2026-07-17-TEKTON-VisiaT160/)** |
+| **[Toyota URBAN CRUISER HYRYDER](2026-08-21-URBANCRUISERHYRYDER-ECNGS/)** | **[Kia SYROS EV (^)](2026-08-05-SYROSEV-HTK42kWh/)** | **[Honda ZR-V e:HEV (^)](2026-07-31-ZRVeHEV-EX20iMMD/)** |
 | **<span style="font-family: monospace; color: red;">FAIL</span>** | **<span style="font-family: monospace; color: red;">FAIL</span>** | **<span style="font-family: monospace; color: red;">FAIL</span>** |
-| 31.07.26 | 29.07.26 | 17.07.26 |
+| 21.08.26 | 05.08.26 | 31.07.26 |
 |  |  |  |
-| **[Tata XPRES](2026-06-22-XPRES-12RevotronCNG/)** | **[Mercedes-Benz CLA ELECTRIC (^)](2026-06-13-CLAELECTRIC-CLA200StandardRange58kWh/)** | **[MG ZS EV](2026-06-09-ZSEV-Executive50kWh/)** |
-| **<span style="font-family: monospace; color: red;">FAIL</span>** | **<span style="font-family: monospace; color: red;">FAIL</span>** | **<span style="font-family: monospace; color: green;">PASS</span>** |
-| 22.06.26 | 13.06.26 | 09.06.26 |
+| **[Maruti Suzuki BREZZA (^)](2026-07-29-BREZZA-LXi10BoosterJet/)** | **[Nissan TEKTON (^)](2026-07-17-TEKTON-VisiaT160/)** | **[Tata XPRES](2026-06-22-XPRES-12RevotronCNG/)** |
+| **<span style="font-family: monospace; color: red;">FAIL</span>** | **<span style="font-family: monospace; color: red;">FAIL</span>** | **<span style="font-family: monospace; color: red;">FAIL</span>** |
+| 29.07.26 | 17.07.26 | 22.06.26 |
 |  |  |  |
-| **[Hyundai CRETA ELECTRIC](2026-06-05-CRETAELECTRIC-Executive42kWh/)** | **[Honda CITY i-VTEC (^)](2026-06-05-CITYiVTEC-SV15iVTEC/)** | **[Mahindra SCORPIO CLASSIC (^)](2026-06-01-SCORPIOCLASSIC-S/)** |
-| **<span style="font-family: monospace; color: red;">FAIL</span>** | **<span style="font-family: monospace; color: red;">FAIL</span>** | **<span style="font-family: monospace; color: green;">PASS</span>** |
-| 05.06.26 | 05.06.26 | 01.06.26 |
+| **[Mercedes-Benz CLA ELECTRIC (^)](2026-06-13-CLAELECTRIC-CLA200StandardRange58kWh/)** | **[MG ZS EV](2026-06-09-ZSEV-Executive50kWh/)** | **[Hyundai CRETA ELECTRIC](2026-06-05-CRETAELECTRIC-Executive42kWh/)** |
+| **<span style="font-family: monospace; color: red;">FAIL</span>** | **<span style="font-family: monospace; color: green;">PASS</span>** | **<span style="font-family: monospace; color: red;">FAIL</span>** |
+| 13.06.26 | 09.06.26 | 05.06.26 |
 |  |  |  |
-| **[Mahindra BOLERO NEO (^)](2026-06-01-BOLERONEO-N4/)** | **[Mahindra BOLERO CLASSIC (^)](2026-06-01-BOLEROCLASSIC-B4/)** | **[Toyota URBAN CRUISER EBELLA (^)](2026-06-01-URBANCRUISEREBELLA-E361kWhFWD/)** |
-| **<span style="font-family: monospace; color: green;">PASS</span>** | **<span style="font-family: monospace; color: green;">PASS</span>** | **<span style="font-family: monospace; color: red;">FAIL</span>** |
+| **[Honda CITY i-VTEC (^)](2026-06-05-CITYiVTEC-SV15iVTEC/)** | **[Mahindra SCORPIO CLASSIC (^)](2026-06-01-SCORPIOCLASSIC-S/)** | **[Mahindra BOLERO NEO (^)](2026-06-01-BOLERONEO-N4/)** |
+| **<span style="font-family: monospace; color: red;">FAIL</span>** | **<span style="font-family: monospace; color: green;">PASS</span>** | **<span style="font-family: monospace; color: green;">PASS</span>** |
+| 05.06.26 | 01.06.26 | 01.06.26 |
+|  |  |  |
+| **[Mahindra BOLERO CLASSIC (^)](2026-06-01-BOLEROCLASSIC-B4/)** | **[Toyota URBAN CRUISER EBELLA (^)](2026-06-01-URBANCRUISEREBELLA-E361kWhFWD/)** | **[Maruti Suzuki FRONX](2026-06-01-FRONX-SigmaSCNG/)** |
+| **<span style="font-family: monospace; color: green;">PASS</span>** | **<span style="font-family: monospace; color: red;">FAIL</span>** | **<span style="font-family: monospace; color: red;">FAIL</span>** |
 | 01.06.26 | 01.06.26 | 01.06.26 |
 |  |  |  |
-| **[Maruti Suzuki FRONX](2026-06-01-FRONX-SigmaSCNG/)** | **[Honda CITY e:HEV (^)](2026-06-01-CITYeHEV-ZXPlus15iMMD/)** | **[Maruti Suzuki WAGON R](2026-05-24-WAGONR-TourH3SCNG/)** |
+| **[Honda CITY e:HEV (^)](2026-06-01-CITYeHEV-ZXPlus15iMMD/)** | **[Maruti Suzuki WAGON R](2026-05-24-WAGONR-TourH3SCNG/)** | **[Maruti Suzuki DZIRE](2026-05-24-DZIRE-TourSSCNG/)** |
 | **<span style="font-family: monospace; color: red;">FAIL</span>** | **<span style="font-family: monospace; color: red;">FAIL</span>** | **<span style="font-family: monospace; color: red;">FAIL</span>** |
-| 01.06.26 | 01.06.26 | 24.05.26 |
+| 01.06.26 | 24.05.26 | 24.05.26 |
 |  |  |  |
-| **[Maruti Suzuki DZIRE](2026-05-24-DZIRE-TourSSCNG/)** | **[Maruti Suzuki e VITARA (^)](2026-05-22-eVITARA-Delta49kWhFWD/)** | **[Kia EV9 (^)](2026-04-11-EV9-GTLineAWD/)** |
-| **<span style="font-family: monospace; color: red;">FAIL</span>** | **<span style="font-family: monospace; color: red;">FAIL</span>** | **<span style="font-family: monospace; color: red;">FAIL</span>** |
-| 24.05.26 | 22.05.26 | 11.04.26 |
-|  |  |  |
-| **[Mahindra XUV 3XO EV (^)](2026-04-10-XUV3XOEV-AX539kWh/)** | **[Tata PUNCH.EV (^)](2026-04-10-PUNCHEV-Smart30kWh/)** | **[Mahindra THAR (^)](2026-04-04-THAR-AXTRWD3door/)** |
-| **<span style="font-family: monospace; color: green;">PASS</span>** | **<span style="font-family: monospace; color: red;">FAIL</span>** | **<span style="font-family: monospace; color: green;">PASS</span>** |
-| 10.04.26 | 10.04.26 | 04.04.26 |
-|  |  |  |
-| **[Nissan GRAVITE (^)](2026-04-04-GRAVITE-Visia10B4D/)** | **[Kia SELTOS (^)](2026-04-04-SELTOS-HTESmartstreamG15/)** | **[Mahindra XUV 7XO (^)](2026-04-03-XUV7XO-AX/)** |
+| **[Maruti Suzuki e VITARA (^)](2026-05-22-eVITARA-Delta49kWhFWD/)** | **[Kia EV9 (^)](2026-04-11-EV9-GTLineAWD/)** | **[Mahindra XUV 3XO EV (^)](2026-04-10-XUV3XOEV-AX539kWh/)** |
 | **<span style="font-family: monospace; color: red;">FAIL</span>** | **<span style="font-family: monospace; color: red;">FAIL</span>** | **<span style="font-family: monospace; color: green;">PASS</span>** |
-| 04.04.26 | 04.04.26 | 03.04.26 |
+| 22.05.26 | 11.04.26 | 10.04.26 |
 |  |  |  |
-| **[Renault DUSTER (^)](2026-04-03-DUSTER-authenticTCe100/)** | **[Hyundai EXTER (^)](2026-04-03-EXTER-HX212Kappa2/)** |  |
-| **<span style="font-family: monospace; color: red;">FAIL</span>** | **<span style="font-family: monospace; color: red;">FAIL</span>** |  |
-| 03.04.26 | 03.04.26 |  |
+| **[Tata PUNCH.EV (^)](2026-04-10-PUNCHEV-Smart30kWh/)** | **[Mahindra THAR (^)](2026-04-04-THAR-AXTRWD3door/)** | **[Nissan GRAVITE (^)](2026-04-04-GRAVITE-Visia10B4D/)** |
+| **<span style="font-family: monospace; color: red;">FAIL</span>** | **<span style="font-family: monospace; color: green;">PASS</span>** | **<span style="font-family: monospace; color: red;">FAIL</span>** |
+| 10.04.26 | 04.04.26 | 04.04.26 |
+|  |  |  |
+| **[Kia SELTOS (^)](2026-04-04-SELTOS-HTESmartstreamG15/)** | **[Mahindra XUV 7XO (^)](2026-04-03-XUV7XO-AX/)** | **[Renault DUSTER (^)](2026-04-03-DUSTER-authenticTCe100/)** |
+| **<span style="font-family: monospace; color: red;">FAIL</span>** | **<span style="font-family: monospace; color: green;">PASS</span>** | **<span style="font-family: monospace; color: red;">FAIL</span>** |
+| 04.04.26 | 03.04.26 | 03.04.26 |
+|  |  |  |
+| **[Hyundai EXTER (^)](2026-04-03-EXTER-HX212Kappa2/)** |  |  |
+| **<span style="font-family: monospace; color: red;">FAIL</span>** |  |  |
+| 03.04.26 |  |  |
 |  |  |  |
 
 (^) evaluation based on desktop research

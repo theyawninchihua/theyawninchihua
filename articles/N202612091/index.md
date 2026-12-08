@@ -19,6 +19,7 @@ Tested in person in its bare-bones, fleet-friendly 'Commute' variant [launched e
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/TpWwYKOqjio?si=lmxzOB0fPr9fcLHm" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
+
 ## Facelift fails to improve Toyota Innova Hycross' rear seatbelt reminder
 
 [Evaluated earlier this year](../N202609181/) based on an in-person test, the [pre-facelift Toyota INNOVA HYCROSS](../../whatthebeep/2026-09-18-INNOVAHYCROSS-ZX20Hybrid/) was found to have a rear seatbelt reminder that lacked occupant detection and failed to audibly alert unbelted occupants in the second row unless a belt changed status.

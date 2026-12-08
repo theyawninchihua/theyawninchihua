@@ -9,7 +9,7 @@ title: "Home"
 
 ## Latest articles
 
-[![Banner](articles/N202612051/banner.png)](articles/N202612051/)05.12.2026 **NOTICE** • [The Yawning Chihuahua to publish new #WhatTheBeep rear seatbelt reminder evaluations](articles/N202612051/)
+[![Banner](articles/N202612091/banner.png)](articles/N202612091/)09.12.2026 **NOTICE** • [MG's Windsor EV impresses with enhanced rear seatbelt reminder as Toyota Innova Hycross disappoints again](articles/N202612091/)
 
 | | | |
 | --- | --- | --- |
@@ -21,9 +21,9 @@ title: "Home"
 
 |  |  |  |
 | - | - | - |
-| **[Mahindra XUV400 (^)](whatthebeep/2026-11-20-XUV400-ECPro35kWh/)** |  |  |
-| **<span style="font-family: monospace; color: green;">PASS</span>** |  |  |
-| 20.11.26 |  |  |
+| **[MG WINDSOR EV](whatthebeep/2026-12-09-WINDSOREV-Commute38kWh/)** | **[Toyota INNOVA HYCROSS](whatthebeep/2026-12-09-INNOVAHYCROSS-ZX20Hybrid/)** |  |
+| **<span style="font-family: monospace; color: green;">PASS</span>** | **<span style="font-family: monospace; color: red;">FAIL</span>** |  |
+| 09.12.26 | 09.12.26 |  |
 |  |  |  |
 
 [View more](whatthebeep/)
