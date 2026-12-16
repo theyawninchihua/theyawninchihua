@@ -9,11 +9,11 @@ title: "Home"
 
 ## Latest articles
 
-[![Banner](articles/N202612091/banner.png)](articles/N202612091/)09.12.2026 **NOTICE** • [MG's Windsor EV impresses with enhanced rear seatbelt reminder as Toyota Innova Hycross disappoints again](articles/N202612091/)
+[![Banner](articles/N202612171/banner.png)](articles/N202612171/)17.12.2026 **NOTICE** • [2026 in Review: A Deep Dive into Indian Cars' Rear Seatbelt Reminders](articles/N202612171/)
 
 | | | |
 | --- | --- | --- |
-| [![Banner](articles/N202611201/banner.png)](articles/N202611201/)20.11.2026 **NOTICE** • [Mahindra XUV400 gains intelligent rear seatbelt reminder](articles/N202611201/) | [![Banner](articles/N202611141/banner.png)](articles/N202611141/)14.11.2026 **NOTICE** • [Luxury cars' rear seatbelt reminders not immune to India-specific downgrades](articles/N202611141/) | [![Banner](articles/N202610301/banner.png)](articles/N202610301/)30.10.2026 **NOTICE** • [Grand Vitara fails #WhatTheBeep.](articles/N202610301/) |
+| [![Banner](articles/N202612091/banner.png)](articles/N202612091/)09.12.2026 **NOTICE** • [MG's Windsor EV impresses with enhanced rear seatbelt reminder as Toyota Innova Hycross disappoints again](articles/N202612091/) | [![Banner](articles/N202611201/banner.png)](articles/N202611201/)20.11.2026 **NOTICE** • [Mahindra XUV400 gains intelligent rear seatbelt reminder](articles/N202611201/) | [![Banner](articles/N202611141/banner.png)](articles/N202611141/)14.11.2026 **NOTICE** • [Luxury cars' rear seatbelt reminders not immune to India-specific downgrades](articles/N202611141/) |
 
 [View more](articles/)
 
