@@ -37,10 +37,13 @@ Evaluations throughout 2026 uncovered three different kinds of rear seatbelt rem
 
 - 34 cars had systems that beep only when a rear seatbelt that was already fastened is then unfastened, failing to audibly alert occupants who never buckle up
     ![type 1](type1.png)
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/Hl08mYK9Z8U?si=Qjo2mBPIMGhAJpBM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 - 12 cars had systems that detected occupancy and would beep when an occupant is present and not belted
     ![type 2](type2.png)
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/TpWwYKOqjio?si=sW0KWcn1shHt1ECX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 - 3 cars had systems that would beep when any rear seatbelt was not fastened, regardless of occupancy, resulting in false alerts that could annoy drivers to the extent of keeping the belts perpetually fastened
     ![type 3](type3.png)
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/lt-NBp1_j3E?si=2acbcuj8TxeLj6TO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ## In 8 models, regional downgrades for India result in weaker rear seatbelt reminders than global counterparts
 
